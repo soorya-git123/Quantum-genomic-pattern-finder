@@ -1,2 +1,28 @@
-# Quantum-genomic-pattern-finder
-An AI and Quantum Computing based genomic analysis platform for detecting DNA patterns, mutations, disease-associated motifs, and genomic anomalies. The system combines quantum-inspired algorithms, machine learning, and interactive visualizations to enable advanced genomic sequence analysis and pattern discovery.
+# Quantum Genomic Pattern Finder
+
+## Overview
+Quantum Genomic Pattern Finder is a web-based platform for genomic sequence analysis, mutation detection, and DNA pattern discovery using machine learning and quantum-inspired techniques.
+
+## Features
+- DNA sequence analysis
+- Mutation detection
+- Disease-associated motif identification
+- Genomic report generation
+- Interactive visualizations
+- Web-based user interface
+
+## Technologies Used
+- Python
+- Django
+- HTML
+- CSS
+- Machine Learning
+
+## Project Structure
+- app1/ : Main application
+- genome/ : Django project settings
+- templates/ : HTML templates
+- static/ : CSS and static files
+
+## Author
+Soorya R
